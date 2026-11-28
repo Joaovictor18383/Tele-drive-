@@ -9,9 +9,9 @@
   </p>
 </div>
 
-## Versão 1.1.20
+## Versão 1.1.21
 
-Correção da abertura de fotos no celular, com progresso, espera limitada, nova tentativa e prioridade para a imagem escolhida. A cópia de exibição usa até 2048 pixels para reduzir o consumo de memória, preservando o original criptografado.
+Downloads Android agora usam o seletor nativo do sistema e só concluem após confirmar a gravação. Instale o APK novo para receber esta correção. As fotos usam o original verificado e um cache limitado em memória para evitar downloads repetidos.
 
 - **Fotos**: galeria com as imagens reais do cofre, organizada por data, com favoritos e pesquisa.
 - Prévias locais de até **768 pixels**, recuperadas do original criptografado; tentativa automática para falhas temporárias e opção de tentar novamente.
@@ -48,6 +48,6 @@ Para reabrir o cofre sem repetir a senha mestra, marque **Desbloquear automatica
 ## Documentação
 
 - [Instalação, atualizações e permissões](docs/APLICATIVOS.md)
-- [Testes e limitações da versão 1.1.20](docs/VALIDACAO-1.1.20.md)
+- [Testes e limitações da versão 1.1.21](docs/VALIDACAO-1.1.21.md)
 
 Os diretórios de código anteriores neste repositório correspondem à implementação legada. Os instaladores atuais usam a edição web; não use instruções antigas como configuração de produção da edição atual.
