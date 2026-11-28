@@ -20,3 +20,5 @@ Os testes automatizados usam transporte isolado; não equivalem a um novo upload
 - APK 1.1.18 / 10118: assinatura v2/v3 e certificado original confirmados. Componentes de teste não estão no APK de release.
 - Manifestos de Android e Windows validados; conteúdo alterado rejeitado. O teste do atualizador Windows aguardou o processo encerrar, validou SHA-256 e iniciou o instalador de teste.
 - Vercel: implantação de produção dpl_FE6DJtEhkLfzYN7SQaPsfN9oTeNR em READY. Site público verificado em desktop e perfil Android: entrada, ausência de rolagem horizontal, tema escuro móvel, módulo Telegram, galeria de 768 pixels e bloqueio da API para visitante sem conta. CSP presente e service worker contendo a galeria nova.
+
+- Release público v1.1.18 liberado como mais recente. APK, instalador, alias do atualizador e os dois manifestos foram baixados pelas URLs públicas e coincidiram com os SHA-256 locais. O atualizador Windows aceitou o manifesto e o instalador públicos.
