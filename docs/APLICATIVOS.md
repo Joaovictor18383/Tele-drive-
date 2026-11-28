@@ -24,7 +24,7 @@ Para publicar uma atualização Android, execute também `android/sign-update.ps
 
 ## Login salvo
 
-**Lembrar de mim** vem marcado. O cookie de autenticação é HttpOnly e permanece válido por até 30 dias, com renovação durante o uso. Autorizações MTProto continuam cifradas no dispositivo. Sair, revogar um dispositivo, limpar os dados do aplicativo ou perder a autorização do Telegram pode exigir novo login.
+**Lembrar de mim** vem marcado. O cookie de autenticação é HttpOnly e permanece válido por até 365 dias, com renovação durante o uso. Autorizações MTProto continuam cifradas no dispositivo. Sair, revogar um dispositivo, limpar os dados do aplicativo ou perder a autorização do Telegram pode exigir novo login.
 
 Desde a versão 1.1.14, marque **Desbloquear automaticamente neste aparelho** ao abrir o cofre para autorizar a reabertura sem senha mestra. Essa opção é voluntária: cifra a chave do cofre com uma chave AES não exportável no IndexedDB, vinculada ao cofre e ao cabeçalho criptográfico atual. A senha mestra não é salva. Somente use em aparelho pessoal com bloqueio de tela; quem conseguir usar este perfil do dispositivo poderá abrir o cofre. Essa proteção local não resiste a código malicioso executado na mesma origem ou a um aparelho comprometido.
 
@@ -35,3 +35,9 @@ Bloquear o cofre manualmente, sair da conta, mudar a senha mestra ou trocar a ch
 No Meu Drive ou Início, clique com o botão direito na área vazia para abrir **Nova pasta**, **Upload de arquivo**, **Upload de pasta** e **Bloco de notas**. No celular, as mesmas ações ficam em **+ Novo**. O editor salva arquivos de texto UTF-8 de até 2 MiB, permite editar textos existentes e aceita Ctrl/Cmd+S. As alterações são enviadas por AES-GCM em blocos, com chave e identidade de conteúdo novas. O índice substitui o conteúdo somente depois do envio; falhas de leitura impedem salvar um texto vazio sobre o original.
 
 Imagens e vídeos compatíveis recebem uma prévia WebP local, pequena e cifrada dentro do índice. Ela aparece durante a transferência e nas visualizações de lista e grade após salvar, inclusive em outros aparelhos com o cofre desbloqueado. Arquivos antigos sem prévia mantêm a geração sob demanda para imagens pequenas. Formatos sem decodificador compatível, imagens acima de 24 MiB e arquivos que excedam o tempo de geração usam o ícone do formato. Nenhuma miniatura é publicada em URL externa.
+
+## Atualização 1.1.18
+
+A galeria está na opção Fotos, sem seção Telefoto separada. As imagens de todas as pastas aparecem por data de envio, com favoritos, pesquisa e abertura do original. A prévia pequena do índice é substituída por uma prévia local de até 768 pixels após baixar e verificar o conteúdo criptografado. O cache de melhor qualidade permanece apenas em memória e é limitado a 8 MiB e 36 entradas. Falhas temporárias recebem uma nova tentativa; há botão para tentar novamente quando necessário. Os originais e o índice não são regravados para melhorar a prévia.
+
+O bloqueio por inatividade vem desativado, inclusive ao migrar as preferências anteriores; ainda pode ser ativado nas configurações. O login com Lembrar de mim é renovável por 365 dias. Sair, bloquear manualmente ou revogar uma sessão continuam disponíveis. Android e Windows compartilham a interface publicada e os manifestos de atualização assinados. No Android, confirme a instalação quando solicitado; em versões anteriores a 1.1.13, instale o APK mais recente manualmente uma vez.
