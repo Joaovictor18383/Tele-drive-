@@ -9,7 +9,9 @@
   </p>
 </div>
 
-## Versão 1.1.18
+## Versão 1.1.19
+
+No Android, o ícone abre diretamente o login, sem a tela com Abrir o cofre / Usar sessão antiga. Quem já está conectado continua na própria conta.
 
 - **Fotos**: galeria com as imagens reais do cofre, organizada por data, com favoritos e pesquisa.
 - Prévias locais de até **768 pixels**, recuperadas do original criptografado; tentativa automática para falhas temporárias e opção de tentar novamente.
@@ -46,6 +48,6 @@ Para reabrir o cofre sem repetir a senha mestra, marque **Desbloquear automatica
 ## Documentação
 
 - [Instalação, atualizações e permissões](docs/APLICATIVOS.md)
-- [Testes e limitações da versão 1.1.18](docs/VALIDACAO-1.1.18.md)
+- [Testes e limitações da versão 1.1.18](docs/VALIDACAO-1.1.19.md)
 
 Os diretórios de código anteriores neste repositório correspondem à implementação legada. Os instaladores atuais usam a edição web; não use instruções antigas como configuração de produção da edição atual.

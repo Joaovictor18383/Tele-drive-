@@ -12,7 +12,7 @@ Para gerar uma atualização, altere a versão do pacote, execute `npm run build
 
 ## Android
 
-`Tele-Drive.apk` requer Android 7 ou superior. A tela inicial oferece **Abrir o cofre** na janela interna com Android System WebView e **Usar sessão antiga** para abrir a edição anterior com um navegador compatível. A janela interna pode pedir um novo login porque usa um armazenamento próprio. Para instalar uma versão nova do APK, use um APK assinado com o mesmo certificado e um `versionCode` maior. O Android exige confirmação para atualizações de APK instaladas fora da loja.
+`Tele-Drive.apk` requer Android 7 ou superior. A partir da versão 1.1.19, tocar no ícone abre diretamente a página de login na janela interna, sem a tela Abrir o cofre / Usar sessão antiga. Uma conta salva continua sendo restaurada automaticamente. O mesmo perfil WebView e o identificador do pacote são mantidos. Reabrir pelo ícone retoma a janela existente. Para atualizar, instale o APK assinado com o mesmo certificado por cima da versão anterior, sem desinstalar nem apagar dados. O Android exige confirmação para instalar APKs fora da loja.
 
 Entre com nome e senha do Tele Drive. Na primeira conexão do aparelho, escolha **Neste celular**, informe o API ID, o API Hash e o telefone do Telegram com DDI. Solicite o código e volte ao Tele Drive para confirmá-lo. O Telegram pode exigir a senha de duas etapas. Os dados de autorização seguem diretamente deste aparelho ao Telegram. A sessão é cifrada e fica salva no aparelho. O QR segue disponível para autorizar com uma segunda tela.
 
