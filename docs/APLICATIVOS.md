@@ -41,3 +41,7 @@ Imagens e vídeos compatíveis recebem uma prévia WebP local, pequena e cifrada
 A galeria está na opção Fotos, sem seção Telefoto separada. As imagens de todas as pastas aparecem por data de envio, com favoritos, pesquisa e abertura do original. A prévia pequena do índice é substituída por uma prévia local de até 768 pixels após baixar e verificar o conteúdo criptografado. O cache de melhor qualidade permanece apenas em memória e é limitado a 8 MiB e 36 entradas. Falhas temporárias recebem uma nova tentativa; há botão para tentar novamente quando necessário. Os originais e o índice não são regravados para melhorar a prévia.
 
 O bloqueio por inatividade vem desativado, inclusive ao migrar as preferências anteriores; ainda pode ser ativado nas configurações. O login com Lembrar de mim é renovável por 365 dias. Sair, bloquear manualmente ou revogar uma sessão continuam disponíveis. Android e Windows compartilham a interface publicada e os manifestos de atualização assinados. No Android, confirme a instalação quando solicitado; em versões anteriores a 1.1.13, instale o APK mais recente manualmente uma vez.
+
+## Fotos no celular — versão 1.1.20
+
+O visualizador tem progresso, cancelamento de chamadas MTProto e opção de tentar novamente. As outras miniaturas são pausadas ao abrir uma foto. A cópia de exibição reduz a memória usada sem alterar o original. Mantenha o Android System WebView atualizado. Os testes e as limitações constam em VALIDACAO-1.1.20.md; não há garantia para todos os modelos e formatos.
